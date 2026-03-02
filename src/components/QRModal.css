@@ -1,0 +1,34 @@
+.qr-modal {
+    max-width: 380px;
+    text-align: center;
+}
+
+.qr-display {
+    display: flex;
+    justify-content: center;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    margin-bottom: 20px;
+}
+
+.qr-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 8px;
+}
+
+.qr-label {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.qr-subtitle {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-family: monospace;
+    letter-spacing: 0.05em;
+}
